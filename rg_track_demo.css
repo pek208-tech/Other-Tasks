@@ -82,23 +82,23 @@ a { text-decoration: none; color: inherit; }
   justify-content: center;
 }
 
-@media (min-width: 360px) and (max-width: 374px)  {
+@media (min-width: 320px) and (max-width: 374px)  {
   .bg {
-    background: url("./img/phone.png") top center / 100% auto no-repeat;
+    background: url("./img/galaxy-s8.png") top center / 100% auto no-repeat;
   }
   .content{
   position: absolute;
-  top: 254px;
-  left: calc(50% + 93px);
+  top: 358px;
+  left: calc(50% + 102px);
   }
   .appicon{
-    width: 59px;
-    height: 59px;
-    border-radius: 16px;
+    width: 55px;
+    height: 55px;
+    border-radius: 22px;
   }
   .num{
-    top: calc(50% - 46px);
-    left: calc(50% - -16px);
+    top: calc(50% - 44px);
+    left: calc(50% - -11px);
     font-weight: 500;
   }
 }
@@ -106,21 +106,22 @@ a { text-decoration: none; color: inherit; }
 
 @media (min-width: 375px) and (max-width: 389px)  {
   .bg {
-    background: url("./img/phone.png") top center / 100% auto no-repeat;
+    background: url("./img/phone-se.png") top center / 100% auto no-repeat;
   }
   .content{
   position: absolute;
-  top: 265px;
-  left: calc(50% + 97px);
+  top: 44px;
+  left: calc(50% + 96px);
   }
   .appicon{
-    width: 61px;
-    height: 61px;
-    border-radius: 16px;
+    width: 63px;
+    height: 63px;
+    border-radius: 15px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.25);
   }
   .num{
     top: calc(50% - 46px);
-    left: calc(50% - -16px);
+    left: calc(50% - -12px);
     font-weight: 500;
   }
 }
@@ -133,12 +134,12 @@ a { text-decoration: none; color: inherit; }
   }
   .content{
   position: absolute;
-  top: 274px;
+  top: 275px;
   left: calc(50% + 101px);
   }
   .appicon{
-    width: 64px;
-    height: 64px;
+    width: 65px;
+    height: 65px;
     border-radius: 16px;
   }
   .num{
@@ -149,14 +150,36 @@ a { text-decoration: none; color: inherit; }
 }
 
 
-@media (min-width: 412px) and (max-width: 414px) {
+@media (min-width: 412px) and (max-width: 413px) {
   .bg {
-    background: url("./img/phone.png") top center / 100% auto no-repeat;
+    background: url("./img/galaxy-S20-ultra.png") top center / 100% auto no-repeat;
   }
   .content{
   position: absolute;
-  top: 291px;
-  left: calc(50% + 107px);
+  top: 554px;
+  left: calc(50% + 110px);
+  }
+  .appicon{
+    width: 61px;
+    height: 61px;
+    border-radius: 22px;
+  }
+  .num{
+    top: calc(50% - 47px);
+    left: calc(50% - -12px);
+    font-weight: 500;
+  }
+}
+
+
+@media (min-width: 414px) and (max-width: 429px) {
+  .bg {
+    background: url("./img/phone-xr.png") top center / 100% auto no-repeat;
+  }
+  .content{
+  position: absolute;
+  top: 81px;
+  left: calc(50% + 108px);
   }
   .appicon{
     width: 68px;
@@ -176,8 +199,8 @@ a { text-decoration: none; color: inherit; }
   }
   .content{
   position: absolute;
-  top: 304px;
-  left: calc(50% + 112px);
+  top: 305px;
+  left: calc(50% + 111px);
   }
   .appicon{
     width: 70px;
