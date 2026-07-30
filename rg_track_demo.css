@@ -67,3 +67,38 @@ a { text-decoration: none; color: inherit; }
 .content.active {
   display: block;
 }
+
+.num{
+  position: absolute;
+  top: calc(50% - 329px);
+  left: calc(50% - -401px);
+  width: 30px;
+  height: 30px;
+  background-color: #FF002E;
+  border-radius: 50px;
+  color: #fff;
+  display: flex;
+  align-items: center;  
+  justify-content: center;
+}
+
+
+@media (max-width: 450px) {
+  .bg {
+    background: url("./img/phone.png") top center / 100% auto no-repeat;
+  }
+  .content{
+  position: absolute;
+  top: 274px;
+  left: calc(50% + 101px);
+  }
+  .appicon{
+    width: 64px;
+    height: 64px;
+  }
+  .num{
+    top: calc(50% - 46px);
+    left: calc(50% - -16px);
+    font-weight: 500;
+  }
+}
