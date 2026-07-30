@@ -82,8 +82,30 @@ a { text-decoration: none; color: inherit; }
   justify-content: center;
 }
 
+@media (max-width: 375px) {
+  .bg {
+    background: url("./img/phone.png") top center / 100% auto no-repeat;
+  }
+  .content{
+  position: absolute;
+  top: 359px;
+  left: calc(50% + 97px);
+  }
+  .appicon{
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+  }
+  .num{
+    top: calc(50% - 46px);
+    left: calc(50% - -16px);
+    font-weight: 500;
+  }
+}
 
-@media (max-width: 450px) {
+
+
+@media (min-width: 390px) and (max-width: 429px) {
   .bg {
     background: url("./img/phone.png") top center / 100% auto no-repeat;
   }
@@ -95,6 +117,28 @@ a { text-decoration: none; color: inherit; }
   .appicon{
     width: 64px;
     height: 64px;
+    border-radius: 16px;
+  }
+  .num{
+    top: calc(50% - 46px);
+    left: calc(50% - -16px);
+    font-weight: 500;
+  }
+}
+
+@media (min-width: 430px) and (max-width: 720px)  {
+  .bg {
+    background: url("./img/phone.png") top center / 100% auto no-repeat;
+  }
+  .content{
+  position: absolute;
+  top: 304px;
+  left: calc(50% + 112px);
+  }
+  .appicon{
+    width: 70px;
+    height: 70px;
+    border-radius: 16px;
   }
   .num{
     top: calc(50% - 46px);
