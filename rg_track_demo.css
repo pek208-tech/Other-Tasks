@@ -41,6 +41,7 @@ a { text-decoration: none; color: inherit; }
   background-repeat: no-repeat;
   position: relative;
 }
+
 .content{
   position: absolute;
   top: 467px;
